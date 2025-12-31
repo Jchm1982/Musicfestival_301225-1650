@@ -1,0 +1,22 @@
+{
+  "name": "musicfestival_301225-1650",
+  "version": "1.0.0",
+  "description": "Aprendiendo a SASS y NPM",
+  "type": "module",
+  "scripts": {
+    "sass": "sass --watch src/scss:build/css",
+    "dev": "gulp dev"
+  },
+  "keywords": [
+    "SASS",
+    "NPM",
+    "Gulp"
+  ],
+  "author": "JUan C Hernandez",
+  "license": "ISC",
+  "devDependencies": {
+    "gulp": "^5.0.1",
+    "gulp-sass": "^6.0.1",
+    "sass": "^1.97.1"
+  }
+}
